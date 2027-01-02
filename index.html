@@ -243,7 +243,7 @@
   </section>
 
   <section id="practice">
-    <h2>Practice Quiz — 30 Questions</h2>
+    <h2>Practice Quiz — 65 Questions</h2>
     <p class="sub">Har question ka jawab tap karte hi sahi/galat aur chhota explanation milega. Subject filter se ek topic par focus bhi kar sakte ho.</p>
     <div class="tabs" id="quizFilters" role="tablist" aria-label="Quiz subject filter">
       <button class="tab" role="tab" aria-selected="true" data-filter="all">All Subjects</button>
@@ -384,7 +384,46 @@ var QUIZ = [
  {s:"English", q:"Choose the synonym of 'Happy':", o:["Sad","Joyful","Angry","Tired"], a:1, e:"'Joyful' ka matlab bhi khush hota hai — Happy ka synonym hai."},
  {s:"English", q:"Choose the antonym of 'Difficult':", o:["Hard","Tough","Easy","Complex"], a:2, e:"Difficult ka ulta (antonym) hai Easy."},
  {s:"English", q:"Fill in the blank: He ___ to school every day.", o:["go","goes","going","gone"], a:1, e:"'He' third person singular hai, isliye verb mein 's' lagega — goes."},
- {s:"English", q:"Fill in the blank: She is good ___ Mathematics.", o:["in","at","on","for"], a:1, e:"Sahi phrase hai 'good at' — She is good at Mathematics."}
+ {s:"English", q:"Fill in the blank: She is good ___ Mathematics.", o:["in","at","on","for"], a:1, e:"Sahi phrase hai 'good at' — She is good at Mathematics."},
+
+ /* ---------- Set 2 ---------- */
+ {s:"Assam GK", q:"Assam ki rajdhani kahan hai?", o:["Silchar","Dispur","Dibrugarh","Tezpur"], a:1, e:"Dispur Assam ki rajdhani hai, Guwahati ke andar sthit hai."},
+ {s:"Assam GK", q:"Brahmaputra nadi ko Assam mein kya kehte hain?", o:["Luit","Barak","Dhansiri","Kopili"], a:0, e:"Brahmaputra ko Assam mein Luit (Bura Luit) kaha jata hai."},
+ {s:"Maths", q:"15% of 200 = ?", o:["20","25","30","35"], a:2, e:"200 × 15/100 = 30."},
+ {s:"Reasoning", q:"Series complete karo: 2, 6, 12, 20, ?", o:["28","30","32","36"], a:1, e:"Difference 4, 6, 8, phir 10 — 20 + 10 = 30."},
+ {s:"Assam GK", q:"Kaziranga kis ke liye famous hai?", o:["Haathi","Ek seeng wala gainda","Bagh","Hiran"], a:1, e:"Kaziranga ek seeng wale gainda (one-horned rhinoceros) ke liye world-famous hai."},
+ {s:"English", q:"Opposite of 'Ancient'?", o:["Old","Modern","Past","Antique"], a:1, e:"Ancient (prachin) ka opposite hai Modern (aadhunik)."},
+ {s:"India GK", q:"Paani ka chemical formula kya hai?", o:["CO2","O2","H2O","NaCl"], a:2, e:"H2O — 2 hydrogen aur 1 oxygen."},
+ {s:"Assam GK", q:"Assam ka rajya pashu (state animal) kaun hai?", o:["Haathi","Gainda","Bagh","Bandor"], a:1, e:"Assam ka state animal ek seeng wala gainda hai."},
+ {s:"Maths", q:"7 × 8 + 6 = ?", o:["56","62","64","58"], a:1, e:"Pehle multiply: 7 × 8 = 56, phir +6 = 62."},
+ {s:"Assam GK", q:"Bihu saal mein kitni baar manaya jata hai?", o:["1","2","3","4"], a:2, e:"Teen Bihu — Rongali (April), Kongali/Kati (October) aur Bhogali/Magh (January)."},
+ {s:"English", q:"Fill in the blank: He ___ to school daily.", o:["go","goes","going","gone"], a:1, e:"'He' ke saath verb mein 's' lagta hai — goes."},
+ {s:"India GK", q:"Bharat ka Rashtrapati kaun chunta hai?", o:["Janata","Sansad + Vidhan Sabha","PM","Supreme Court"], a:1, e:"Rashtrapati ko Sansad aur Rajya Vidhan Sabhaon ke chune hue sadasya chunte hain."},
+ {s:"Maths", q:"100 ka 1/4 hissa kitna hai?", o:["20","25","30","40"], a:1, e:"100 ÷ 4 = 25."},
+ {s:"Assam GK", q:"Silchar kis nadi ke kinare hai?", o:["Brahmaputra","Barak","Ganga","Yamuna"], a:1, e:"Silchar Barak nadi ke kinare sthit hai."},
+ {s:"India GK", q:"Computer ka dimag kise kehte hain?", o:["RAM","CPU","Mouse","Monitor"], a:1, e:"CPU (Central Processing Unit) ko computer ka dimag kehte hain."},
+
+ /* ---------- Set 3 ---------- */
+ {s:"Assam GK", q:"Assam ka sabse bada sheher kaun sa hai?", o:["Silchar","Guwahati","Dibrugarh","Nagaon"], a:1, e:"Guwahati Assam ka sabse bada sheher hai."},
+ {s:"Maths", q:"25 × 4 = ?", o:["80","90","100","120"], a:2, e:"25 × 4 = 100."},
+ {s:"Assam GK", q:"Majuli kya hai?", o:["Pahad","Nadi dweep","Jheel","Jungle"], a:1, e:"Majuli Brahmaputra nadi mein sthit ek nadi dweep (river island) hai."},
+ {s:"English", q:"Synonym of 'Happy'?", o:["Sad","Joyful","Angry","Tired"], a:1, e:"Joyful ka matlab bhi khush hota hai."},
+ {s:"India GK", q:"Suraj kis disha se ugta hai?", o:["Paschim","Uttar","Purab","Dakshin"], a:2, e:"Suraj Purab (East) se ugta hai aur Paschim mein doobta hai."},
+ {s:"Reasoning", q:"Series complete karo: 3, 9, 27, 81, ?", o:["162","243","324","729"], a:1, e:"Har number ×3 ho raha hai: 81 × 3 = 243."},
+ {s:"Assam GK", q:"Assam ki rajbhasha (official language) kya hai?", o:["Bengali","Hindi","Assamese","Bodo"], a:2, e:"Assamese Assam ki mukhya rajbhasha hai."},
+ {s:"Maths", q:"Ek dozen mein kitne hote hain?", o:["10","12","14","16"], a:1, e:"1 dozen = 12."},
+ {s:"English", q:"Fill in the blank: I ___ a student.", o:["is","am","are","be"], a:1, e:"'I' ke saath hamesha 'am' lagta hai."},
+ {s:"India GK", q:"Bharat ki sabse lambi nadi kaun si hai?", o:["Yamuna","Ganga","Godavari","Brahmaputra"], a:1, e:"Ganga Bharat ki sabse lambi nadi hai (lagbhag 2,525 km)."},
+ {s:"Maths", q:"50 ka 20% = ?", o:["5","10","15","20"], a:1, e:"50 × 20/100 = 10."},
+ {s:"Assam GK", q:"Kamakhya mandir kahan hai?", o:["Silchar","Guwahati","Tezpur","Jorhat"], a:1, e:"Kamakhya mandir Guwahati ki Nilachal pahadi par hai."},
+ {s:"India GK", q:"Paudhe khana kaise banate hain?", o:["Saans se","Prakash sanshleshan","Paani se","Mitti se"], a:1, e:"Paudhe suraj ki roshni se prakash sanshleshan (photosynthesis) dwara khana banate hain."},
+ {s:"Reasoning", q:"Odd one out chuno: 2, 4, 6, 9, 10", o:["2","4","9","10"], a:2, e:"9 odd number hai, baaki sab even hain."},
+ {s:"Assam GK", q:"Assam mein kul jile lagbhag kitne hain?", o:["25","31","35","40"], a:2, e:"Assam mein 35 jile hain."},
+ {s:"Maths", q:"9 ka varg (square) kitna hai?", o:["18","72","81","99"], a:2, e:"9 × 9 = 81."},
+ {s:"English", q:"Plural of 'Child'?", o:["Childs","Children","Childes","Childrens"], a:1, e:"Child ka plural Children hota hai."},
+ {s:"India GK", q:"Bharat ka rashtriya pashu kaun hai?", o:["Sher","Bagh (Tiger)","Haathi","Gainda"], a:1, e:"Bengal Tiger Bharat ka rashtriya pashu hai."},
+ {s:"Maths", q:"1 ghante mein kitne second hote hain?", o:["60","600","3600","36000"], a:2, e:"60 minute × 60 second = 3600 second."},
+ {s:"Assam GK", q:"Chaay (tea) ke liye Assam famous hai — sabse bada chaay kshetra kaun sa hai?", o:["Cachar","Dibrugarh","Kamrup","Goalpara"], a:1, e:"Dibrugarh ko 'Tea City of India' kaha jata hai — Assam ka sabse bada chaay kshetra."}
 ];
 
 var answered = {}; // index -> true/false (correct?)
